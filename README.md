@@ -119,7 +119,7 @@ O arquivo `docs/codigo_esp32.zip`, usado pelo botão de download do site, não c
 
 ## Equipe
 
-- Integrantes: Danilo Andrade Santos, Gabriel Nunes da Silva, Livia Santana
+- Integrantes: Danilo Andrade Santos, Gabriel Nunes da Silva, Livia Santana, Victor Silva Souza
 - Orientadores: João Meire, Luiz Carlos (Coordenador).
 
 ## Banner
