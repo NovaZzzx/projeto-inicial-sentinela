@@ -1,7 +1,7 @@
 # SENTINELA
 
 Monitoramento preditivo para torno mecânico, com ESP32-S3.
-TCC da ETEC Lauro Gomes · Protótipo · 100% offline
+TCC da ETEC Lauro Gomes em continuidade na ETEC Julio de Mesquita · Protótipo · 100% offline
 
 <img height="520" alt="iii_feira_unifesp" src="https://github.com/user-attachments/assets/0a535d71-1ef8-4cb7-ae9d-82542f13963d" />
 <img height="520" alt="apresentacao_sentinela" src="https://github.com/user-attachments/assets/2b1ee065-ca67-4866-b9c6-ec0bef13c209" />
