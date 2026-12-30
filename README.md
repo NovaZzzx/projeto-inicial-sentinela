@@ -1,18 +1,20 @@
-# BEYONDER 4.0
+# SENTINELA
 
-**Continuação do SENTINELA: monitoramento preditivo para torno mecânico, com ESP32-S3**
-TCC da ETEC Lauro Gomes em continuidade na ETEC Julio de Mesquita · Protótipo
+**Monitoramento preditivo para torno mecânico, com ESP32-S3**
+TCC da ETEC Lauro Gomes em continuidade na ETEC Julio de Mesquita · Protótipo · 100% offline
 
 <img height="520" alt="iii_feira_unifesp" src="https://github.com/user-attachments/assets/0a535d71-1ef8-4cb7-ae9d-82542f13963d" />
 <img height="520" alt="apresentacao_sentinela" src="https://github.com/user-attachments/assets/2b1ee065-ca67-4866-b9c6-ec0bef13c209" />
 
-## A iniciativa
+## Por que este repositório está aqui
 
-**Victor Silva Souza**, integrante da equipe original, assume a continuidade do projeto com a permissão de **Danilo Andrade Santos**. O objetivo é levar o protótipo que observa o torno a um sistema mais completo, confiável e capaz de agir.
+O SENTINELA tem uma história que merece ser guardada, e este espaço existe em homenagem a ela. Fiz parte da equipe que a escreveu e, em 2027, com a confiança e a permissão de **Danilo Andrade Santos**, recebo a responsabilidade de levar o que aprendemos muito mais longe.
 
-Este repositório é um fork. A base descrita abaixo vem do SENTINELA; as evoluções do BEYONDER 4.0 estão sinalizadas como planejadas até serem entregues.
+Aqui fica o ponto de partida, como ele é. O próximo capítulo, o **BEYONDER 4.0**, terá um repositório próprio.
 
-## O projeto de origem
+— **Victor Silva Souza**
+
+## O projeto
 
 A pergunta era: como acompanhar a saúde de um torno mecânico sem mexer na máquina e sem depender de uma solução comercial cara e fechada?
 
@@ -42,31 +44,23 @@ O SENTINELA respondeu com um painel que lê sensores, grava os dados em cartão 
 - **Calculadora de oficina:** conicidade, usinagem e RPM.
 - **Caixa IP65**, com fonte de 5 V / 3 A e interruptor.
 
-## Diagnóstico do SENTINELA
+## O que o SENTINELA ensinou
 
-| Ponto identificado | Situação atual | Melhoria proposta |
-|---|---|---|
-| Contagem de rotações | O sensor Hall se mostrou uma falha prática grande | Revisar a fixação ou adotar outra solução |
-| Componentes sem uso | 4 relés, 2 ZMPT101B, acelerômetro/giroscópio da placa e buzzer sem alimentação, alguns sem fios | Integrar o que for útil e retirar o restante |
-| Display 128x64 ao lado do DHT11 | Disfuncional | Diagnosticar ligação, endereço e código |
-| Menu principal | Cerca de 3 das 7 opções estão completas | Implementar e testar todas as funções |
-| Atuação na máquina | Não atua no comando elétrico | Acionamento seguro pelo comando |
-| Supervisório | Não acessível a mais de 10 m | Ampliar o alcance |
-| ESP32-S3 | Apenas coleta dados | Processamento local com TinyML |
+Todo protótipo deixa lições. Estas são as que levo comigo:
 
-## Evoluções planejadas
+| Onde o SENTINELA chegou | Até onde dá para ir |
+|---|---|
+| Rotação por sensor Hall, que se mostrou uma grande falha prática | Uma medição de RPM confiável |
+| 4 relés, 2 ZMPT101B, acelerômetro/giroscópio da placa e buzzer sem alimentação, alguns sem fios | Cada componente com uma função real |
+| Display 128x64 ao lado do DHT11 disfuncional | Informação visível no próprio equipamento |
+| Cerca de 3 das 7 opções do menu completas | Um menu inteiro funcionando |
+| Observa o torno, sem atuar no comando elétrico | Atuação segura, seguindo a NR10 |
+| Supervisório não acessível a mais de 10 m | Acompanhamento à distância |
+| ESP32-S3 apenas coletando dados | Análise na própria placa, com TinyML |
 
-- [ ] **Manutenção:** revisar alimentação, fiação, displays e sensores
-- [ ] **Rotação:** substituir ou corrigir a medição de RPM
-- [ ] **Menu:** completar as 7 opções
-- [ ] **Comando elétrico:** ligar e desligar o torno pelos contatores, seguindo a NR10
-- [ ] **Supervisório:** acesso a mais de 10 m
-- [ ] **TinyML:** treinar um modelo com os registros em CSV para detectar anomalias
-- [ ] **Expansão:** alertas via Wi-Fi/MQTT (Telegram) e ESP-NOW entre máquinas
+### Uma ideia deixada em aberto: o comando elétrico
 
-### Proposta de comando elétrico
-
-KEx representa o "Contator Eletrônico" do sistema. A implementação exige supervisão de profissional habilitado, e a parada de emergência da máquina não deve depender do ESP32.
+No diagrama, KEx representa o "Contator Eletrônico" do Sentinela. Qualquer implementação exige supervisão de profissional habilitado.
 
 <img width="400" alt="Sentinela_Comando_Eletrico" src="https://github.com/user-attachments/assets/8e1d827d-c259-4c9a-bcc0-fd7b9b833013" />
 
@@ -103,17 +97,12 @@ sentinela/
 
 <img height="310" alt="foto_interna_sentinela" src="https://github.com/user-attachments/assets/233eacdd-d063-4903-a0ee-486b62e4fd04" /><img height="310" alt="foto_sentinela_fechado" src="https://github.com/user-attachments/assets/cbf47c9e-9e8a-4d96-a311-c3652db216e6" />
 
-## Créditos
+## Equipe
 
-**Continuação (BEYONDER 4.0):** Victor Silva Souza
-
-**Equipe original do SENTINELA:** Danilo Andrade Santos, Gabriel Nunes da Silva, Livia Santana e Victor Silva Souza
-**Orientadores:** João Meire e Luiz Carlos (Coordenador)
+- **Integrantes:** Danilo Andrade Santos, Gabriel Nunes da Silva, Livia Santana, Victor Silva Souza
+- **Orientadores:** João Meire, Luiz Carlos (Coordenador)
 
 ## Licença
 
 Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
-
-## Licença
-
 Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
