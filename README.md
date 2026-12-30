@@ -6,7 +6,7 @@ TCC da ETEC Lauro Gomes em continuidade na ETEC Julio de Mesquita · Protótipo 
 <img height="520" alt="iii_feira_unifesp" src="https://github.com/user-attachments/assets/0a535d71-1ef8-4cb7-ae9d-82542f13963d" />
 <img height="520" alt="apresentacao_sentinela" src="https://github.com/user-attachments/assets/2b1ee065-ca67-4866-b9c6-ec0bef13c209" />
 
-## Por que este repositório está aqui
+## Por que este repositório está aqui?
 
 O SENTINELA tem uma história que merece ser guardada, e este espaço existe em homenagem a ela. Fiz parte da equipe que a escreveu fornecendo apoio e ideias e, em 2027, com a confiança e a permissão de **Danilo Andrade Santos**, recebo a responsabilidade de levar o que aprendemos muito mais longe.
 
