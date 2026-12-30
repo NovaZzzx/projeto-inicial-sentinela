@@ -8,7 +8,7 @@ TCC da ETEC Lauro Gomes em continuidade na ETEC Julio de Mesquita · Protótipo 
 
 ## Por que este repositório está aqui
 
-O SENTINELA tem uma história que merece ser guardada, e este espaço existe em homenagem a ela. Fiz parte da equipe que a escreveu e, em 2027, com a confiança e a permissão de **Danilo Andrade Santos**, recebo a responsabilidade de levar o que aprendemos muito mais longe.
+O SENTINELA tem uma história que merece ser guardada, e este espaço existe em homenagem a ela. Fiz parte da equipe que a escreveu fornecendo apoio e ideias e, em 2027, com a confiança e a permissão de **Danilo Andrade Santos**, recebo a responsabilidade de levar o que aprendemos muito mais longe.
 
 Aqui fica o ponto de partida, como ele é. O próximo capítulo, o **BEYONDER 4.0**, terá um repositório próprio.
 
